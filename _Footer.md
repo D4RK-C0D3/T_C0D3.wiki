@@ -1,0 +1,1 @@
+copyright@D4RK-C0D3
